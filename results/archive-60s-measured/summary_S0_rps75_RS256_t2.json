@@ -1,0 +1,81 @@
+{
+  "scenario": "S0",
+  "load_rps": 75,
+  "jwt_alg": "RS256",
+  "duration": "60s",
+  "attack_fraction": 0.4,
+  "http_reqs": 5046,
+  "p50_ms": 192.998,
+  "p95_ms": 884.7569999999998,
+  "p99_ms": 6784.5677,
+  "dropped_iterations": 4,
+  "matrix": {
+    "API1": {
+      "tp": 96,
+      "fp": 379,
+      "tn": 719,
+      "fn": 196,
+      "block_rate": 0.3287671232876712,
+      "false_positive_rate": 0.3451730418943534,
+      "attacks_sent": 292,
+      "benign_sent": 1098,
+      "p95_latency_ms": 882.3850499999999
+    },
+    "API2": {
+      "tp": 105,
+      "fp": 348,
+      "tn": 698,
+      "fn": 197,
+      "block_rate": 0.347682119205298,
+      "false_positive_rate": 0.3326959847036329,
+      "attacks_sent": 302,
+      "benign_sent": 1046,
+      "p95_latency_ms": 874.7656999999997
+    },
+    "API4": {
+      "tp": 100,
+      "fp": 194,
+      "tn": 337,
+      "fn": 213,
+      "block_rate": 0.3194888178913738,
+      "false_positive_rate": 0.3653483992467043,
+      "attacks_sent": 313,
+      "benign_sent": 531,
+      "p95_latency_ms": 887.5862
+    },
+    "API5": {
+      "tp": 107,
+      "fp": 0,
+      "tn": 0,
+      "fn": 212,
+      "block_rate": 0.335423197492163,
+      "false_positive_rate": null,
+      "attacks_sent": 319,
+      "benign_sent": 0,
+      "p95_latency_ms": 885.5903
+    },
+    "API8": {
+      "tp": 106,
+      "fp": 174,
+      "tn": 351,
+      "fn": 200,
+      "block_rate": 0.3464052287581699,
+      "false_positive_rate": 0.3314285714285714,
+      "attacks_sent": 306,
+      "benign_sent": 525,
+      "p95_latency_ms": 881.5875
+    },
+    "A10": {
+      "tp": 105,
+      "fp": 0,
+      "tn": 0,
+      "fn": 209,
+      "block_rate": 0.3343949044585987,
+      "false_positive_rate": null,
+      "attacks_sent": 314,
+      "benign_sent": 0,
+      "p95_latency_ms": 949.6845999999999
+    }
+  },
+  "ts": "2026-12-01T10:57:46.021Z"
+}

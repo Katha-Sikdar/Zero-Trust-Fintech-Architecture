@@ -1,0 +1,81 @@
+{
+  "scenario": "S0",
+  "load_rps": 38,
+  "jwt_alg": "RS256",
+  "duration": "60s",
+  "attack_fraction": 0.4,
+  "http_reqs": 2562,
+  "p50_ms": 12.635,
+  "p95_ms": 12.992,
+  "p99_ms": 13.484689999999999,
+  "dropped_iterations": 0,
+  "matrix": {
+    "API1": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 562,
+      "fn": 152,
+      "block_rate": 0,
+      "false_positive_rate": 0,
+      "attacks_sent": 152,
+      "benign_sent": 562,
+      "p95_latency_ms": 12.951049999999999
+    },
+    "API2": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 534,
+      "fn": 157,
+      "block_rate": 0,
+      "false_positive_rate": 0,
+      "attacks_sent": 157,
+      "benign_sent": 534,
+      "p95_latency_ms": 12.982
+    },
+    "API4": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 255,
+      "fn": 163,
+      "block_rate": 0,
+      "false_positive_rate": 0,
+      "attacks_sent": 163,
+      "benign_sent": 255,
+      "p95_latency_ms": 13.124049999999999
+    },
+    "API5": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 164,
+      "block_rate": 0,
+      "false_positive_rate": null,
+      "attacks_sent": 164,
+      "benign_sent": 0,
+      "p95_latency_ms": 13.0472
+    },
+    "API8": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 263,
+      "fn": 152,
+      "block_rate": 0,
+      "false_positive_rate": 0,
+      "attacks_sent": 152,
+      "benign_sent": 263,
+      "p95_latency_ms": 12.9842
+    },
+    "A10": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 160,
+      "block_rate": 0,
+      "false_positive_rate": null,
+      "attacks_sent": 160,
+      "benign_sent": 0,
+      "p95_latency_ms": 13.1835
+    }
+  },
+  "ts": "2026-12-01T10:51:50.218Z"
+}
